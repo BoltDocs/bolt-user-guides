@@ -2,6 +2,7 @@
 title: "About Cheat Sheets"
 description: "About Cheat Sheets - User Guides - Bolt"
 pubDate: 2026-02-12
+inApp: true
 ---
 
 Cheat sheets are quick reference guides covering popular programming languages, frameworks, and tools. You can learn more about cheat sheets at [Dash Cheat Sheets](https://kapeli.com/cheatsheets).

@@ -2,6 +2,9 @@
 title: "Importing Docsets from Feeds"
 description: "Importing Docsets from Feeds - User Guides - Bolt"
 pubDate: 2026-02-12
+inApp: true
+inAppAssets:
+  - dash-feed-on-documentation-sites.png
 ---
 
 Docset feeds are XML files used by Dash for installing and updating docsets. You can learn more about docset feeds in the [Docset Generation Guide](https://kapeli.com/docsets#dashdocsetfeed) from Dash.

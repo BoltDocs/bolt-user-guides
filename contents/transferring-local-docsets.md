@@ -2,6 +2,12 @@
 title: "Transferring Local Docsets"
 description: "Transferring Local Docsets - User Guides - Bolt"
 pubDate: 2026-02-12
+inApp: true
+inAppAssets:
+  - reveal-dash-docset-in-finder.png
+  - share-docset-from-files-to-bolt.png
+  - import-docset-from-files.png
+  - transfer-docset-from-finder.png
 ---
 
 Bolt is designed to be compatible with Dash docsets. You can follow these instructions to transfer docsets from your Mac into Bolt.

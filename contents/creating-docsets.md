@@ -2,6 +2,7 @@
 title: "Creating Your Own Docsets"
 description: "Creating Your Own Docsets - User Guides - Bolt"
 pubDate: 2026-02-12
+inApp: true
 ---
 
 Bolt is designed to be compatible with Dash docsets. To create your own docsets, follow the [Docset Generation Guide](https://kapeli.com/docsets) from Dash.
